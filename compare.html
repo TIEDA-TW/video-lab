@@ -88,7 +88,7 @@ const I=[['畫面質感','場景細節、像不像完成的作品','主觀判斷
 ['出片速度','機器跑一分鐘成片的時間','依時間給分：2 分鐘內 5 分，15 分鐘內 4 分，30 分鐘內 3 分，55 分鐘內 2 分，更久 1 分。'],
 ['修改容易','改一句話或一個畫面要重做多少','2.5D 測試中，改時間表後整片重算約 4 到 13 分鐘；AI 要重新生成，結果不一定相同。'],
 ['準備輕鬆','第一次開始前要準備多少','有紀錄的三個 3D 角色，各花約 3.4 到 5.6 小時才通過驗收。'],
-['大量製作','能不能穩定做出一整套','綠幕分層完成 80 支課程；Canvas 完成 45 支短片，其中 17 支教學片共用同一套版面。']];
+['大量製作','能不能穩定做出一整套','綠幕分層完成 80 支課程；Canvas 完成 51 支短片，其中 17 支教學片共用同一套版面。']];
 const $=i=>document.getElementById(i),avg=(m,w)=>m.s.reduce((a,v,i)=>a+v*w[i],0)/w.reduce((a,b)=>a+b),E=[1,1,1,1,1,1,1,1];
 const f=v=>v.toFixed(1),bars=(w)=>{const r=M.map(m=>({m,v:avg(m,w)})).sort((a,b)=>b.v-a.v);return r.map(x=>`<div class="row ${f(x.v)===f(r[0].v)?'top':''}"><b>${x.m.n}</b><div class="track"><div class="fill" style="width:${x.v/5*100}%"></div></div><span class="n">${f(x.v)}</span></div>`).join('')};
 $('total').innerHTML=bars(E);
