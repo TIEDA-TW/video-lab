@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>六種影片做法比較｜喵星人AI遊戲國</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="六種影片做法的八項評分、算圖時間、不同用途的排名與優缺點。">
+<style>
+@font-face{font-family:Huninn;src:url(huninn.woff2) format("woff2");font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#f3f6f8,#0f1c23);--band:light-dark(#fff,#182a33);--card:var(--band);--ink:light-dark(#16303d,#e9f1f4);--sub:light-dark(#4c6470,#a9bfc9);--line:light-dark(#cfdae0,#304650);--accent:light-dark(#0b6b7c,#6fd0df);--bar:var(--accent);--soft:light-dark(#a3c7cf,#2f6675);--key:light-dark(#a92a5b,#ff9cc0);
+--h1:light-dark(#e6eef1,#22363f);--h2:light-dark(#c8e0e4,#27505b);--h3:light-dark(#8fc0c9,#2f7280);--h4:light-dark(#1f7787,#6fc0cd);--h5:light-dark(#07444f,#b3ebf3);
+--t1:var(--ink);--t3:light-dark(#16303d,#fff);--t4:light-dark(#fff,#0f1c23);
+--head:Huninn,"PingFang TC","Microsoft JhengHei",sans-serif;--body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 var(--body);-webkit-text-size-adjust:100%;overflow-x:clip}
+.tabs{border-bottom:1px solid var(--line);background:var(--card)}
+.tabs div{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;gap:28px}
+.tabs a{color:var(--sub);text-decoration:none;font:400 18px/1.4 var(--head);padding:14px 0 11px;border-bottom:3px solid transparent}
+.tabs a:hover{color:var(--ink)}.tabs a[aria-current]{color:var(--ink);border-color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+section,header,footer{padding:48px max(18px,calc((100% - 1152px)/2))}footer{border-top:1px solid var(--line);color:var(--sub);font-size:16px}
+h1,h2,h3{font-family:var(--head)}
+.band{background:var(--band)}
+h1{font-size:clamp(30px,4.6vw,50px);line-height:1.3;font-weight:400;margin:0 0 14px;}
+h1 span{display:inline-block}
+h2{font-size:clamp(23px,3vw,31px);line-height:1.3;font-weight:400;margin:0 0 8px;text-wrap:balance}
+h3{font-size:21px;margin:0;font-weight:400}
+p{margin:0 0 12px;max-width:44em}.sub{color:var(--sub)}small{font-size:14px;color:var(--sub)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center}
+.row{display:grid;grid-template-columns:8.6em minmax(0,1fr) 3.4em;gap:10px;align-items:center;padding:7px 0}
+.row b{font-weight:600}.track{height:22px}.fill{height:100%;background:var(--soft);border-radius:0 4px 4px 0}
+.top .fill{background:var(--bar)}.top b,.top .n{font-weight:900;color:var(--key)}
+.n{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 28px;margin-top:24px}
+.card img{width:100%;height:230px;object-fit:cover;object-position:50% 40%;border-radius:6px;display:block;margin-bottom:12px}
+.card p{margin:6px 0 0}.card dl{margin:10px 0 0;display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:4px 6px}.card dt{font-weight:600;color:var(--key)}.card dd{margin:0}
+.scroll{overflow-x:auto;margin-top:18px}
+table{border-collapse:separate;border-spacing:2px;width:100%}
+th{font-weight:600;font-size:14px;padding:6px 4px;line-height:1.35}tbody th{text-align:left;font-size:15px;min-width:6.4em}
+.heat td{height:46px;text-align:center;font-weight:600;font-size:17px;border-radius:4px;min-width:50px;font-variant-numeric:tabular-nums}
+.s1{background:var(--h1);color:var(--t1)}.s2{background:var(--h2);color:var(--t1)}.s3{background:var(--h3);color:var(--t3)}.s4{background:var(--h4);color:var(--t4)}.s5{background:var(--h5);color:var(--t4)}
+.heat .avg td{background:none;font-weight:900;border-top:2px solid var(--ink);border-radius:0}.heat .avg th{border-top:2px solid var(--ink)}
+.key{display:flex;gap:4px;align-items:center;margin-top:12px;font-size:14px;color:var(--sub);flex-wrap:wrap}.key i{width:30px;height:16px;border-radius:3px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:22px}.three .row{grid-template-columns:7.4em minmax(0,1fr) 2.8em;font-size:15px;padding:4px 0}.three .track{height:16px}
+.time .row{grid-template-columns:8.6em minmax(0,1fr) 7.4em}
+.why td{border-bottom:1px solid var(--line);padding:9px 8px;vertical-align:top}.why th{text-align:left;border-bottom:1px solid var(--line);padding:9px 8px;vertical-align:top}.why{border-spacing:0}
+a{color:var(--bar)}ul{padding-left:1.2em;margin:8px 0;max-width:46em}
+@media(max-width:860px){.hero,.three{grid-template-columns:minmax(0,1fr);gap:24px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){section,header{padding-block:32px}.cards{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:7.6em minmax(0,1fr) 2.8em}.time .row{grid-template-columns:7.6em minmax(0,1fr) 6.6em}.heat tbody th{position:sticky;left:0;background:var(--bg)}.heat{border-spacing:1px;table-layout:fixed}.heat thead th:first-child{width:4.9em}.heat td{min-width:0;font-size:15px}.heat th{font-size:12px;padding:4px 0}.heat tbody th{min-width:0;font-size:13px}}
+.go{display:inline-block;margin-top:10px;padding:6px 0}@media(max-width:640px){.tabs div{padding:0 18px}.why thead{display:none}.why,.why tbody,.why tr,.why th,.why td{display:block;border:0;padding:0}.why tr{border-bottom:1px solid var(--line);padding:12px 0}.why th{font-size:17px}.why td:nth-child(2){color:var(--sub);font-size:15px}}
+</style></head><body>
+<nav class="tabs" aria-label="網站分頁"><div><a href="./">影片作品</a><a href="compare.html" aria-current=page>六種做法比較</a></div></nav>
+<header class="hero"><div>
+<h1><span>教學和宣傳</span><span>先用 Canvas，</span><span>劇情片用 3D 角色</span></h1>
+<p>我們用過六種做法製作影片。Canvas 純程式 2D 的綜合分數最高，因為它出片快、好修改，文字也最清楚。</p>
+<p>但只看畫面效果，3D 角色以小幅差距排第一。選做法時，要先問這支影片拿來做什麼。</p>
+</div><div><h3>綜合分數（滿分 5 分）</h3><div id="total"></div><small>八項指標平均計算，每項 1 到 5 分。</small></div></header>
+
+<section class="band"><h2>六種做法，差在畫面由誰產生</h2><p class="sub">從 AI 直接畫出動態，到每一格都由程式計算。越靠後，人能控制的部分越多。</p><div class="cards" id="cards"></div></section>
+
+<section><h2>沒有一種做法每項都強</h2><p class="sub">顏色越醒目，分數越高。前四項看畫面效果，後四項看製作效率。</p>
+<div class="scroll"><table class="heat" id="heat"></table></div>
+<div class="key"><span>弱</span><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="s4"></i><i class="s5"></i><span>強</span></div></section>
+
+<section class="band time"><h2>做一分鐘影片，機器要跑多久</h2><p class="sub">只算電腦產生畫面的時間，不含寫劇本、寫程式、配音和修改。</p><div id="time"></div>
+<ul><li>Canvas、Three.js、2.5D、3D 角色是實際紀錄。Canvas 用 17 支教學片計算，3D 角色用五分鐘的〈夜市喵生〉計算。</li><li>綠幕分層和 AI 生成動畫是推算：每段平均 8 到 9 秒，本機約需 8 到 11 分鐘。AI 生成動畫假設每段都一次成功，實際常要重做。</li><li>各做法同時執行的程式數不同，適合看差距大小，不適合比小數。</li></ul></section>
+
+<section><h2>換一種用途，排名就會變</h2><p class="sub">同樣的分數，依用途加重不同指標後重新計算。</p><div class="three" id="use"></div>
+<p style="margin-top:22px">需要老師出鏡講解時，直接選綠幕分層。六種做法裡，只有它有會說話的真人風格老師。</p></section>
+
+<section class="band"><h2>分數怎麼來的</h2><p class="sub">這是依專案製作紀錄做的內部評分，不是觀眾調查。</p>
+<div class="scroll"><table class="why"><thead><tr><th>指標</th><th>在看什麼</th><th>主要依據</th></tr></thead><tbody id="why"></tbody></table></div>
+<h3 style="margin-top:26px">看這份比較時要注意</h3>
+<ul><li>畫面質感和角色演出是主觀判斷，換人評分可能不同。評分者也是製作這些影片的 AI 助理，建議由同事再評一次。</li><li>前期準備只比第一次。3D 角色做好後，可以重複用在每一部片。</li><li>評分時間是 2026-12-24 上午，當天下午完成的 RPG Maker MV 影片只加進支數，沒有重新評分。</li><li>沒有比較花費。各做法用掉的 AI 助理用量沒有分開記錄。</li><li>六種做法拍的內容不同，只有〈春天在哪裡〉用同一份劇本和音軌比過三種程式做法。</li></ul>
+</section>
+
+<footer><p>方塊世界短片是風格測試，並非 Minecraft 官方產品，也未獲 Mojang 或 Microsoft 核准或與其有關聯。</p></footer>
+<script>{
+const M=[
+{k:'ai',n:'AI 生成動畫',img:'ai.jpg',y:60,s:[5,3,1,2,1,2,4,2],t:70,tl:'約 59～81 分',how:'先畫一張圖，再請 AI 讓圖動起來。',good:'場景細節豐富，不必建模就有故事感。',bad:'角色容易走樣，每次結果都不同。',use:'短鏡頭、氣氛畫面'},
+{k:'green',n:'綠幕分層',img:'green.jpg',y:50,s:[4,4,3,4,2,3,2,4],t:44,tl:'約 37～51 分',how:'AI 只生成老師，去背後疊在固定的教室和黑板上。',good:'有老師帶著講解，黑板文字和示範都正確。',bad:'流程步驟多，老師鏡頭要花時間生成。',use:'四分鐘左右的完整課程'},
+{k:'mix',n:'2.5D 分層動畫',img:'mix.jpg',y:38,s:[4,3,4,4,4,4,3,3],t:7.7,tl:'3.4～12 分',how:'把平面角色放進有深度的場景，再移動鏡頭。',good:'最像原本的插畫，素材可以重複使用。',bad:'角色大幅轉身時，要另外處理。',use:'已有角色插圖的故事'},
+{k:'3d',n:'3D 角色',img:'3d.jpg',y:96,s:[4,5,4,3,2,2,1,3],t:37,tl:'37 分',how:'把角色做成有骨架的 3D 模型，像演員一樣走位演戲。',good:'能走路、對戲、跳舞，也能換鏡頭角度。',bad:'第一次建模很花時間，動作可能穿模。',use:'劇情片、歌舞、系列角色'},
+{k:'three',n:'Three.js 3D',img:'three.jpg',y:62,s:[3,3,5,4,4,4,3,3],t:9.5,tl:'9.5 分',how:'角色和場景都用程式搭成 3D，由瀏覽器算圖。',good:'鏡頭自由，不需要準備圖片素材。',bad:'造型比較簡單，細節要慢慢調整。',use:'方塊世界、遊戲感短片'},
+{k:'canvas',n:'Canvas 2D',img:'canvas.jpg',y:60,s:[3,2,5,5,5,5,4,5],t:.93,tl:'0.9 分',how:'每一格畫面都用程式畫成平面圖。',good:'文字清楚、改稿快，容易做成一整套。',bad:'不適合複雜的立體動作和細膩表演。',use:'課程教學、宣傳、互動問答'}];
+const I=[['畫面質感','場景細節、像不像完成的作品','主觀判斷。AI 生成動畫的場景細節最多。'],
+['角色演出','能不能走位、對戲、做表情','3D 角色拍過五分鐘劇情片和兩分鐘歌舞；綠幕老師能配合語音說話。'],
+['角色穩定','從頭到尾是不是同一個樣子','從 A 冊第五單元起，AI 生成的 16 段角色動畫全部沒有採用。3D 仍有穿模要處理。'],
+['內容準確','文字、步驟、數值會不會出錯','程式畫的字和積木可以逐項核對；AI 畫的文字常變成亂碼。'],
+['出片速度','機器跑一分鐘成片的時間','依時間給分：2 分鐘內 5 分，15 分鐘內 4 分，30 分鐘內 3 分，55 分鐘內 2 分，更久 1 分。'],
+['修改容易','改一句話或一個畫面要重做多少','2.5D 測試中，改時間表後整片重算約 4 到 13 分鐘；AI 要重新生成，結果不一定相同。'],
+['準備輕鬆','第一次開始前要準備多少','有紀錄的三個 3D 角色，各花約 3.4 到 5.6 小時才通過驗收。'],
+['大量製作','能不能穩定做出一整套','綠幕分層完成 80 支課程；Canvas 完成 45 支短片，其中 17 支教學片共用同一套版面。']];
+const $=i=>document.getElementById(i),avg=(m,w)=>m.s.reduce((a,v,i)=>a+v*w[i],0)/w.reduce((a,b)=>a+b),E=[1,1,1,1,1,1,1,1];
+const f=v=>v.toFixed(1),bars=(w)=>{const r=M.map(m=>({m,v:avg(m,w)})).sort((a,b)=>b.v-a.v);return r.map(x=>`<div class="row ${f(x.v)===f(r[0].v)?'top':''}"><b>${x.m.n}</b><div class="track"><div class="fill" style="width:${x.v/5*100}%"></div></div><span class="n">${f(x.v)}</span></div>`).join('')};
+$('total').innerHTML=bars(E);
+$('cards').innerHTML=M.map(m=>`<div class="card"><img src="compare/${m.img}" style="object-position:50% ${m.y}%" alt="${m.n}的影片畫面"><h3>${m.n}</h3><p>${m.how}</p><dl><dt>優點</dt><dd>${m.good}</dd><dt>限制</dt><dd>${m.bad}</dd><dt>適合</dt><dd>${m.use}</dd></dl><a class="go" href="${m.k==='green'?'https://tieda-tw.github.io/kibo-videos/':'./?m='+m.k}">看${/^[A-Z0-9]/.test(m.n)?' ':''}${m.n}${/[A-Z0-9]$/.test(m.n)?' ':''}的影片</a></div>`).join('');
+const A=[1,1,1,1,0,0,0,0],B=[0,0,0,0,1,1,1,1],line=(t,w,c)=>`<tr class="avg"><th>${t}</th>${M.map(m=>`<td>${f(avg(m,w))}</td>`).join('')}</tr>`;
+const rows=(a,b)=>I.slice(a,b).map((x,i)=>`<tr><th>${x[0]}</th>${M.map(m=>`<td class="s${m.s[a+i]}">${m.s[a+i]}</td>`).join('')}</tr>`).join('');
+$('heat').innerHTML=`<thead><tr><th></th>${M.map(m=>`<th>${m.n}</th>`).join('')}</tr></thead><tbody>${rows(0,4)}${line('畫面效果平均',A)}${rows(4,8)}${line('製作效率平均',B)}</tbody>`;
+$('time').innerHTML=[...M].sort((a,b)=>a.t-b.t).map(m=>`<div class="row ${m.k==='canvas'?'top':''}"><b>${m.n}</b><div class="track"><div class="fill" style="width:${m.t/70*100}%"></div></div><span class="n">${m.tl}</span></div>`).join('');
+const U=[['課程教學','加重內容準確，其次是角色穩定、修改和大量製作',[1,1,2,3,1,2,1,2]],['快速宣傳','加重畫面質感、出片速度和修改',[3,1,2,2,3,3,2,1]],['劇情故事','加重角色演出和畫面質感',[3,4,2,0,1,1,0,1]]];
+$('use').innerHTML=U.map(u=>`<div><h3>${u[0]}</h3><p class="sub">${u[1]}</p>${bars(u[2])}</div>`).join('');
+$('why').innerHTML=I.map(x=>`<tr><th>${x[0]}</th><td>${x[1]}</td><td>${x[2]}</td></tr>`).join('');
+}</script></body></html>

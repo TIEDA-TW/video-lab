@@ -22,7 +22,11 @@ a{color:var(--accent)}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-.hero{padding:64px 0 32px}
+.tabs{border-bottom:1px solid var(--line);background:var(--card)}
+.tabs div{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;gap:28px}
+.tabs a{color:var(--sub);text-decoration:none;font:400 18px/1.4 var(--head);padding:14px 0 11px;border-bottom:3px solid transparent}
+.tabs a:hover{color:var(--ink)}.tabs a[aria-current]{color:var(--ink);border-color:var(--accent)}
+.hero{padding:56px 0 32px}
 h1{font-size:clamp(36px,6vw,64px)}
 .hero p{margin-top:16px;max-width:36em;font-size:19px;color:var(--sub)}
 .strip{display:flex;gap:12px;overflow-x:auto;padding:4px 24px 20px;scrollbar-width:thin;max-width:1480px;margin:0 auto}
@@ -89,7 +93,7 @@ dialog::backdrop{background:rgb(6 16 22/.8)}
  th,td{border:0;padding:0 0 10px}td::before{content:attr(data-l);display:block;color:var(--sub);font-size:14px}
 }
 @media(max-width:640px){
- .wrap{padding:0 18px}.hero{padding:40px 0 24px}section.wrap{padding-top:36px;padding-bottom:36px}.strip{padding-left:18px}.strip button{flex-basis:116px}.strip img{width:116px}
+ .wrap,.tabs div{padding:0 18px}.hero{padding:40px 0 24px}section.wrap{padding-top:36px;padding-bottom:36px}.strip{padding-left:18px}.strip button{flex-basis:116px}.strip img{width:116px}
  .films{grid-template-columns:1fr 1fr}
  .bar .wrap{flex-direction:column;flex-wrap:nowrap}.set{margin-right:-18px;padding-right:18px}
  .play{grid-template-columns:1fr}.play video{width:100%;height:auto;max-height:58dvh}.side{padding:18px}.ctl{flex-wrap:nowrap;gap:6px}.ctl button{padding:8px;flex:1 1 auto;white-space:nowrap}
@@ -98,6 +102,7 @@ dialog::backdrop{background:rgb(6 16 22/.8)}
 </style>
 </head>
 <body>
+<nav class="tabs" aria-label="網站分頁"><div><a href="./" aria-current=page>影片作品</a><a href="compare.html">六種做法比較</a></div></nav>
 <header class="hero"><div class="wrap">
 <h1>影片是怎麼做出來的</h1>
 <p>這裡收錄 87 部短片與測試片，每個系列都寫了用途、設計想法和製作步驟。想做新影片時，先選做法，再找相近的例子來看。</p>
@@ -105,7 +110,7 @@ dialog::backdrop{background:rgb(6 16 22/.8)}
 <div class="strip" id="strip" aria-label="不同畫風的影片"></div>
 <main>
 <section class="wrap"><h2>先選做法</h2>
-<p class="lead">五種做法的差別，在於畫面由誰產生。</p>
+<p class="lead">五種做法的差別，在於畫面由誰產生。想看評分和算圖時間，請看<a href="compare.html">六種做法比較</a>，那裡多了有老師出鏡的綠幕分層。</p>
 <table><thead><tr><th>做法</th><th>適合</th><th>優點</th><th>限制</th><th>主要工具</th></tr></thead><tbody id="methods"></tbody></table></section>
 <section class="wrap"><h2>每部片都會走的流程</h2>
 <p class="lead">做法不同，順序大致相同。前兩步想清楚，後面就少重做。</p>
@@ -157,6 +162,7 @@ fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j;for(
  for(const m of D.methods){const r=el('tr');r.style.setProperty('--c',`var(--${m.id})`);const h=el('th','',m.name);h.scope='row';h.append(el('small','',m.one));r.append(h);[['適合',m.use],['優點',m.good],['限制',m.bad],['主要工具',m.tools]].forEach(([l,t])=>{const c=el('td','',t);c.dataset.l=l;r.append(c)});$('#methods').append(r)}
  ['panda-3','rpg-5','kibo-3','octo-4','block-4','play-1','kibo-6','panda-4','octo-5','sprout-1','kibo-2','panda-5','block-1','kibo-5','octo-6','story-22'].forEach(id=>{const v=all.find(x=>x.id===id);if(!v)return;const b=el('button'),i=el('img');i.src=`posters/${id}.jpg`;i.alt=v.t;b.append(i);b.onclick=()=>open(v);$('#strip').append(b)});
  filters($('#fm'),[['','全部'],...D.methods.map(m=>[m.id,m.name])],v=>fm=v);filters($('#fu'),['','宣傳','教學','娛樂','測試'].map(x=>[x,x||'全部']),v=>fu=v);draw();
+ const q=D.methods.findIndex(m=>m.id===new URLSearchParams(location.search).get('m'));if(q>=0){$('#fm').querySelectorAll('button')[q+1].click();$('#fm').scrollLeft=$('#fm').querySelectorAll('button')[q+1].offsetLeft-60;scrollTo({top:$('.bar').offsetTop,behavior:'instant'})}
  const v=all.find(x=>x.id===location.hash.slice(1));if(v)open(v)}).catch(()=>$('#list').append(el('p','none','影片清單載入失敗，請重新整理頁面。')));
 </script>
 </body>
