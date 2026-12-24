@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>影片製作方法參考｜喵星人AI遊戲國</title>
-<meta name="description" content="77 部影片的用途、設計與製作過程，依五種做法整理。">
+<meta name="description" content="87 部影片的用途、設計與製作過程，依五種做法整理。">
 <style>
 @font-face{font-family:Huninn;src:url(huninn.woff2) format("woff2");font-display:swap}
 :root{--bg:#f3f6f8;--card:#fff;--ink:#16303d;--sub:#4c6470;--line:#cfdae0;--accent:#0b6b7c;--on:#fff;
@@ -100,7 +100,7 @@ dialog::backdrop{background:rgb(6 16 22/.8)}
 <body>
 <header class="hero"><div class="wrap">
 <h1>影片是怎麼做出來的</h1>
-<p>這裡收錄 77 部短片與測試片，每個系列都寫了用途、設計想法和製作步驟。想做新影片時，先選做法，再找相近的例子來看。</p>
+<p>這裡收錄 87 部短片與測試片，每個系列都寫了用途、設計想法和製作步驟。想做新影片時，先選做法，再找相近的例子來看。</p>
 </div></header>
 <div class="strip" id="strip" aria-label="不同畫風的影片"></div>
 <main>
@@ -155,7 +155,7 @@ $('#dlg').addEventListener('close',()=>{if($('#dlg').open)return;const v=$('#v')
 $('#cp').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('#cp').textContent='已複製'}catch{$('#cp').textContent='請複製網址列'}};
 fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j;for(const s of D.series)for(const v of s.videos){v.s=s;all.push(v)}
  for(const m of D.methods){const r=el('tr');r.style.setProperty('--c',`var(--${m.id})`);const h=el('th','',m.name);h.scope='row';h.append(el('small','',m.one));r.append(h);[['適合',m.use],['優點',m.good],['限制',m.bad],['主要工具',m.tools]].forEach(([l,t])=>{const c=el('td','',t);c.dataset.l=l;r.append(c)});$('#methods').append(r)}
- ['panda-3','kibo-3','octo-4','block-4','play-1','kibo-6','panda-4','octo-5','sprout-1','kibo-2','panda-5','block-1','kibo-5','octo-6','story-22'].forEach(id=>{const v=all.find(x=>x.id===id);if(!v)return;const b=el('button'),i=el('img');i.src=`posters/${id}.jpg`;i.alt=v.t;b.append(i);b.onclick=()=>open(v);$('#strip').append(b)});
+ ['panda-3','rpg-5','kibo-3','octo-4','block-4','play-1','kibo-6','panda-4','octo-5','sprout-1','kibo-2','panda-5','block-1','kibo-5','octo-6','story-22'].forEach(id=>{const v=all.find(x=>x.id===id);if(!v)return;const b=el('button'),i=el('img');i.src=`posters/${id}.jpg`;i.alt=v.t;b.append(i);b.onclick=()=>open(v);$('#strip').append(b)});
  filters($('#fm'),[['','全部'],...D.methods.map(m=>[m.id,m.name])],v=>fm=v);filters($('#fu'),['','宣傳','教學','娛樂','測試'].map(x=>[x,x||'全部']),v=>fu=v);draw();
  const v=all.find(x=>x.id===location.hash.slice(1));if(v)open(v)}).catch(()=>$('#list').append(el('p','none','影片清單載入失敗，請重新整理頁面。')));
 </script>
